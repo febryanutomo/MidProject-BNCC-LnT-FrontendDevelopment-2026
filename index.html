@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<div class="layout">
+
+<aside class="sidebar">
+<h2 class="logo">AdminPanel</h2>
+<a href="index.html">🏠 Dashboard</a>
+<a href="users.html">👥 User Management</a>
+<a href="products.html">🛒 Product Management</a>
+</aside>
+
+<div class="main">
+
+<header class="topbar">
+<div style="font-weight:600">Dashboard</div>
+<input class="search" placeholder="Cari sesuatu...">
+</header>
+
+<div class="content">
+
+<div class="cards">
+<div class="card users">
+<h4>Total Users</h4>
+<p id="totalUsers">0</p>
+</div>
+
+<div class="card products">
+<h4>Total Products</h4>
+<p id="totalProducts">0</p>
+</div>
+</div>
+
+<h3>Latest Users</h3>
+<ul id="latestUsers"></ul>
+
+</div>
+</div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

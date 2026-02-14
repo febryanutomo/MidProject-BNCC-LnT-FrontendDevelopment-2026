@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Users</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<div class="layout">
+
+<aside class="sidebar">
+<h2 class="logo">AdminPanel</h2>
+<a href="index.html">🏠 Dashboard</a>
+<a href="users.html">👥 User Management</a>
+<a href="products.html">🛒 Product Management</a>
+</aside>
+
+<div class="main">
+
+<header class="topbar">
+<div style="font-weight:600">User Management</div>
+<input class="search" id="search" placeholder="Cari user..." onkeyup="searchUser()">
+</header>
+
+<div class="content">
+
+<button onclick="openForm()">+ Add User</button>
+
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Email</th>
+<th>Role</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody id="userTable"></tbody>
+</table>
+
+</div>
+</div>
+</div>
+
+<div id="modal" class="modal">
+<div class="modal-content">
+<h3 id="formTitle">Add User</h3>
+
+<input id="name" placeholder="Name">
+<input id="email" placeholder="Email">
+
+<select id="role">
+<option>Admin</option>
+<option>User</option>
+</select>
+
+<select id="status">
+<option>Active</option>
+<option>Inactive</option>
+</select>
+
+<button onclick="saveUser()">Save</button>
+<button onclick="closeForm()">Cancel</button>
+</div>
+</div>
+
+<script src="js/users.js"></script>
+</body>
+</html>
